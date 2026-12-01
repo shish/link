@@ -7,7 +7,7 @@ COPY . /app
 RUN npm run build
 
 
-FROM astral/uv:0.13.6-alpine
+FROM astral/uv:0.13.10-alpine
 VOLUME /data
 EXPOSE 8000
 COPY . /app
