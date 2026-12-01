@@ -30,7 +30,7 @@
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.9",
-        "@graphql-codegen/cli": "^7.4.6",
+        "@graphql-codegen/cli": "^8.0.0",
         "@graphql-codegen/client-preset": "^6.0.0",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
