@@ -89,10 +89,10 @@ export function SurveyPrivacy({
                                 navigator.clipboard
                                     .writeText(my_link)
                                     .then(() => {
-                                        const origText = btn.innerText;
-                                        btn.innerText = "Copied!";
+                                        const origText = btn.textContent;
+                                        btn.textContent = "Copied!";
                                         setTimeout(() => {
-                                            btn.innerText = origText;
+                                            btn.textContent = origText;
                                         }, 1000);
                                     })
                                     .catch((err) => {
