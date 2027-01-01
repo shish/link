@@ -453,6 +453,8 @@ class Mutation:
             )
         )
         db.flush()
+        db.refresh(user)
+        db.refresh(friend)
         return user
 
     ###################################################################

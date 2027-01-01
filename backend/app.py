@@ -63,6 +63,7 @@ def create_app(test_config=None):
         app.config.get("SQLALCHEMY_DATABASE_URI"),  # type: ignore
         echo=app.config.get("DATABASE_ECHO"),
     )
+    app.extensions["sqlalchemy_engine"] = engine
 
     @click.command("init-db")
     def init_db_command():  # pragma: no cover
@@ -70,7 +71,8 @@ def create_app(test_config=None):
         with app.app_context():
             m.Base.metadata.drop_all(engine)
             m.Base.metadata.create_all(engine)
-            m.populate_example_data(Session(engine))
+            with Session(engine) as db:
+                m.populate_example_data(db)
         click.echo("Initialized the database.")
 
     @app.before_request
