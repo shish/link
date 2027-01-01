@@ -20,7 +20,7 @@ updates:
               update-types:
                   - minor
                   - patch
-    - package-ecosystem: pip
+    - package-ecosystem: uv
       assignees:
           - shish
       directory: /
