@@ -10,7 +10,7 @@
         "preview": "vite preview",
         "format": "biome format --write .",
         "lint": "biome lint .",
-        "check": "biome check . && npm test",
+        "check": "biome check . && npx tsc --noEmit && npm test",
         "codegen": "graphql-codegen --watch",
         "cypress": "npx cypress open",
         "cypress-coverage": "rm -rf coverage .nyc_output ; npx cypress run ; npx nyc report --check-coverage --lines 80",
