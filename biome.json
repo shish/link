@@ -1,7 +1,7 @@
 {
     "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
     "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
-    "files": { "includes": ["**", "!frontend/gql", "!!dist"] },
+    "files": { "includes": ["**", "!frontend/gql", "!!dist", "!.mcp.json"] },
     "assist": { "actions": { "source": { "organizeImports": "on" } } },
     "formatter": {
         "indentStyle": "space",
