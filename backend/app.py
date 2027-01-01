@@ -32,7 +32,7 @@ def create_app(test_config=None):
         instance_path=os.path.abspath("./data"),
         static_folder="../frontend/dist",
     )
-    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)  # ty: ignore
+    app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1)
     app.config.from_mapping(
         SQLALCHEMY_DATABASE_URI="sqlite:///data/link2.sqlite",
         SQLALCHEMY_DATABASE_ECHO=False,
