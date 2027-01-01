@@ -2,8 +2,7 @@ import { useMutation } from "@apollo/client/react";
 import { useContext, useState } from "react";
 import { Navigate } from "react-router-dom";
 import { graphql } from "../gql";
-import { useFragment as fragCast } from "../gql/fragment-masking";
-import { GET_ME, ME_FRAGMENT, UserContext } from "../providers/LoginProvider";
+import { GET_ME, UserContext } from "../providers/LoginProvider";
 import { sectionMaker } from "./Section";
 
 export const UPDATE_USER = graphql(`
@@ -38,7 +37,7 @@ export const Settings = sectionMaker(() => {
         update: (cache, { data }) => {
             cache.writeQuery({
                 query: GET_ME,
-                data: { me: fragCast(ME_FRAGMENT, data?.updateUser) },
+                data: { me: data?.updateUser ?? null },
             });
         },
     });

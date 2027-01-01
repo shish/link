@@ -1,4 +1,6 @@
-import type { Comparison, Www } from "../gql/graphql";
+import type { ResponseWithComparisonFragment, Www } from "../gql/graphql";
+
+type Comparison = ResponseWithComparisonFragment["comparison"][number];
 
 export function CompareSection({
     section,

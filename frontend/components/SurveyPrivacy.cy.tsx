@@ -1,4 +1,4 @@
-import { Privacy, type SurveyViewFragment } from "../gql/graphql";
+import type { SurveyViewFragment } from "../gql/graphql";
 import { SAVE_RESPONSE, SurveyPrivacy } from "./SurveyPrivacy";
 
 describe("test", () => {
@@ -12,7 +12,7 @@ describe("test", () => {
     };
     const r = {
         id: 1,
-        privacy: Privacy.Friends,
+        privacy: "FRIENDS" as const,
         answers: [],
     };
     it("playground", () => {

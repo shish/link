@@ -38,10 +38,16 @@ export class Section extends React.Component<
 export function sectionMaker<T extends (...args: any) => any>(
     Component: T,
     className?: string,
-): T {
-    return ((props: Parameters<typeof Component>) => (
+): (
+    props: T extends () => any ? Record<string, never> : Parameters<T>[0],
+) => React.ReactElement {
+    return ((
+        props: T extends () => any ? Record<string, never> : Parameters<T>[0],
+    ) => (
         <Section className={className}>
-            <Component {...props} />
+            {React.createElement(Component, props)}
         </Section>
-    )) as T;
+    )) as (
+        props: T extends () => any ? Record<string, never> : Parameters<T>[0],
+    ) => React.ReactElement;
 }

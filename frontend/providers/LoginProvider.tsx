@@ -71,7 +71,7 @@ export function LoginProvider(props: any) {
         update: (cache, { data }) => {
             cache.writeQuery({
                 query: GET_ME,
-                data: { me: fragCast(ME_FRAGMENT, data?.createUser) },
+                data: { me: data?.createUser ?? null },
             });
         },
     });
@@ -79,7 +79,7 @@ export function LoginProvider(props: any) {
         update: (cache, { data }) => {
             cache.writeQuery({
                 query: GET_ME,
-                data: { me: fragCast(ME_FRAGMENT, data?.login) },
+                data: { me: data?.login ?? null },
             });
         },
     });
@@ -100,7 +100,7 @@ export function LoginProvider(props: any) {
         // ErrorPage only works inside a Route
         return <div>Login Error</div>; // <ErrorPage error={q.error} />;
     }
-    const me = fragCast(ME_FRAGMENT, q.data!.me!);
+    const me = fragCast(ME_FRAGMENT, q.data?.me ?? null);
 
     return (
         <UserContext

@@ -1,4 +1,4 @@
-import { Privacy, type SurveyViewFragment } from "../gql/graphql";
+import type { SurveyViewFragment } from "../gql/graphql";
 import { SurveyQuestions } from "./SurveyQuestions";
 
 describe("test", () => {
@@ -16,12 +16,15 @@ describe("test", () => {
                     order: 1,
                     text: "Cake Baking",
                     flip: "Cake Eating",
+                    extra: null,
                 },
                 {
                     id: 2,
                     section: "Sweet",
                     order: 2,
                     text: "Chocolate",
+                    flip: null,
+                    extra: null,
                 },
                 {
                     id: 3,
@@ -29,18 +32,21 @@ describe("test", () => {
                     order: 1,
                     text: "Pizza Cooking",
                     flip: "Pizza Eating",
+                    extra: null,
                 },
                 {
                     id: 4,
                     section: "Savory",
                     order: 2,
                     text: "Pasta",
+                    flip: null,
+                    extra: null,
                 },
             ],
         };
         const r = {
             id: 1,
-            privacy: Privacy.Friends,
+            privacy: "FRIENDS" as const,
             answers: [],
         };
         cy.mount(<SurveyQuestions survey={s} response={r} />);
