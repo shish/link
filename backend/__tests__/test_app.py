@@ -9,12 +9,14 @@ from ..app import create_app
 
 @pytest.fixture
 def app():
-    yield create_app(
+    app = create_app(
         test_config={
             "SQLALCHEMY_DATABASE_URI": "sqlite:///:memory:",
             "SQLALCHEMY_DATABASE_ECHO": True,
         }
     )
+    yield app
+    app.extensions["sqlalchemy_engine"].dispose()
 
 
 @pytest.fixture

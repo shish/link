@@ -13,13 +13,17 @@ from .. import schema as s
 
 
 @pytest.fixture
-def db() -> Session:
+def db() -> abc.Generator[Session]:
     engine = create_engine("sqlite://", echo=False)
     db = Session(engine)
     m.SECURE = False
     m.Base.metadata.create_all(engine)
     m.populate_example_data(db)
-    return db
+    try:
+        yield db
+    finally:
+        db.close()
+        engine.dispose()
 
 
 @pytest.fixture
