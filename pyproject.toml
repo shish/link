@@ -22,6 +22,8 @@ dev = [
     "ruff",
     "ty",
     "pytest",
+    "pytest-ruff",
+    "pytest-ty",
     "pytest-asyncio",
     "pytest-subtests",
     "pytest-coverage",
@@ -31,7 +33,7 @@ dev = [
 py-modules = ["backend"]
 
 [tool.pytest.ini_options]
-addopts = "--cov --cov-report term-missing --cov-fail-under 95"
+addopts = "--cov --cov-report term-missing --cov-fail-under 95 --ty --ruff --ruff-format"
 
 [tool.coverage.run]
 source = ["backend"]

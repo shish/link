@@ -14,27 +14,6 @@ jobs:
             - uses: astral-sh/setup-uv@v10.4.2
             - run: uv run pytest
 
-    pyformat:
-        runs-on: ubuntu-24.04
-        steps:
-            - uses: actions/checkout@v7
-            - uses: astral-sh/setup-uv@v10.4.2
-            - run: uv run ruff format --check --diff
-
-    pylint:
-        runs-on: ubuntu-24.04
-        steps:
-            - uses: actions/checkout@v7
-            - uses: astral-sh/setup-uv@v10.4.2
-            - run: uv run ruff check --output-format=github
-
-    pytypes:
-        runs-on: ubuntu-24.04
-        steps:
-            - uses: actions/checkout@v7
-            - uses: astral-sh/setup-uv@v10.4.2
-            - run: uv run ty check
-
     jscheck:
         runs-on: ubuntu-24.04
         steps:
@@ -47,9 +26,6 @@ jobs:
         runs-on: ubuntu-24.04
         needs:
             - pytest
-            - pyformat
-            - pylint
-            - pytypes
             - jscheck
         steps:
             - uses: actions/checkout@v7
