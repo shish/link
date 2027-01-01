@@ -331,7 +331,7 @@ dependencies = [
 dev = [
     { name = "pytest" },
     { name = "pytest-asyncio" },
-    { name = "pytest-coverage" },
+    { name = "pytest-cov" },
     { name = "pytest-ruff" },
     { name = "pytest-subtests" },
     { name = "pytest-ty" },
@@ -354,7 +354,7 @@ requires-dist = [
 dev = [
     { name = "pytest" },
     { name = "pytest-asyncio" },
-    { name = "pytest-coverage" },
+    { name = "pytest-cov" },
     { name = "pytest-ruff" },
     { name = "pytest-subtests" },
     { name = "pytest-ty" },
@@ -507,30 +507,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/b1/51/a849f96e117386044471c8ec2bd6cfebacda285da9525c9106aeb28da671/pytest_cov-7.1.0.tar.gz", hash = "sha256:30674f2b5f6351aa09702a9c8c364f6a01c27aae0c1366ae8016160d1efc56b2", size = 55592, upload-time = "2026-03-21T20:11:16.284Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/9d/7a/d968e294073affff457b041c2be9868a40c1c71f4a35fcc1e45e5493067b/pytest_cov-7.1.0-py3-none-any.whl", hash = "sha256:a0461110b7865f9a271aa1b51e516c9a95de9d696734a2f71e3e78f46e1d4678", size = 22876, upload-time = "2026-03-21T20:11:14.438Z" },
-]
-
-[[package]]
-name = "pytest-cover"
-version = "3.0.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "pytest-cov" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/30/27/20964101a7cdb260f8d6c4e854659026968321d10c90552b1fe7f6c5f913/pytest-cover-3.0.0.tar.gz", hash = "sha256:5bdb6c1cc3dd75583bb7bc2c57f5e1034a1bfcb79d27c71aceb0b16af981dbf4", size = 3211, upload-time = "2015-08-01T19:20:22.562Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/9b/7b4700c462628e169bd859c6368d596a6aedc87936bde733bead9f875fce/pytest_cover-3.0.0-py2.py3-none-any.whl", hash = "sha256:578249955eb3b5f3991209df6e532bb770b647743b7392d3d97698dc02f39ebb", size = 3769, upload-time = "2015-08-01T19:20:18.534Z" },
-]
-
-[[package]]
-name = "pytest-coverage"
-version = "0.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "pytest-cover" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/01/81/1d954849aed17b254d1c397eb4447a05eedce612a56b627c071df2ce00c1/pytest-coverage-0.0.tar.gz", hash = "sha256:db6af2cbd7e458c7c9fd2b4207cee75258243c8a81cad31a7ee8cfad5be93c05", size = 873, upload-time = "2015-06-17T21:50:38.956Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/4b/d95b052f87db89a2383233c0754c45f6d3b427b7a4bcb771ac9316a6fae1/pytest_coverage-0.0-py2.py3-none-any.whl", hash = "sha256:dedd084c5e74d8e669355325916dc011539b190355021b037242514dee546368", size = 2013, upload-time = "2015-06-17T22:08:36.771Z" },
 ]
 
 [[package]]
@@ -692,7 +668,7 @@ asyncio = [
 
 [[package]]
 name = "strawberry-graphql"
-version = "0.351.0"
+version = "0.351.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cross-web" },
@@ -701,9 +677,9 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/dd/f4/b241ddd632ef0aa73907da9d61fc145898a8b812972d7a9630934496f9d7/strawberry_graphql-0.351.0.tar.gz", hash = "sha256:dd49a44a550dde69879840c8cc20ebdad22ebb6c6707993e30f5a9dd75f9190d", size = 307591, upload-time = "2026-12-31T18:24:30.884Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b7/b2/6e706c94c334e8aa2dac6488a92f5973c4b5cae71ae1b582f8f43d8c6e43/strawberry_graphql-0.351.1.tar.gz", hash = "sha256:49e137fcbcb7a9ccb9923bdedf8738b8f79341eda845af7749bb212a5e94e85a", size = 307842, upload-time = "2027-01-01T18:55:56.038Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2d/cd/25701c9b98ef776fa0c2ddd30f9445cd56574c8fb647ae2c45a9ad7c6a41/strawberry_graphql-0.351.0-py3-none-any.whl", hash = "sha256:295bedeb7f28835ea4d8390b3aa17a11e89290d6f20354a78c4dbd1b8e078111", size = 420950, upload-time = "2026-12-31T18:24:28.779Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/df/c0e30ebac70d6f0e120945e2795e7ed7993cc51db550427aa3dfe05f49a8/strawberry_graphql-0.351.1-py3-none-any.whl", hash = "sha256:3c912fc3ded9a3dcf89eb67b4787baf3cafce3036cc71e2724ccbc74e97b1790", size = 421178, upload-time = "2027-01-01T18:55:53.885Z" },
 ]
 
 [[package]]
