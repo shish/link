@@ -2,7 +2,18 @@ import { AddQuestion } from "./AddQuestion";
 
 describe("test", () => {
     it("playground", () => {
-        cy.mount(<AddQuestion survey_id={42} />);
-        cy.contains("Comparing your answers for").should("exist");
+        cy.mount(
+            <AddQuestion
+                survey={{
+                    id: 42,
+                    name: "Test Name",
+                    description: "Test Description",
+                    longDescription: "Test Long Description",
+                    owner: { username: "Shish" },
+                    questions: [],
+                }}
+            />,
+        );
+        cy.contains("Add Question").should("exist");
     });
 });

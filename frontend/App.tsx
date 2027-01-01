@@ -25,10 +25,7 @@ const createApolloClient = () => {
     });
 
     return new ApolloClient({
-        link:
-            process.env.NODE_ENV === "production"
-                ? prodHttpLink
-                : debugHttpLink,
+        link: import.meta.env.PROD ? prodHttpLink : debugHttpLink,
         cache: new InMemoryCache(),
     });
 };

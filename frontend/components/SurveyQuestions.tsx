@@ -3,13 +3,14 @@ import type React from "react";
 import { useState } from "react";
 import { graphql } from "../gql";
 import type {
-    Question,
     ResponseWithAnswersFragment,
     SurveyViewFragment,
     Www,
 } from "../gql/graphql";
 import css from "./SurveyQuestions.module.scss";
 import { Tip } from "./Tip";
+
+type Question = SurveyViewFragment["questions"][number];
 
 const ANSWER_FRAGMENT = graphql(`
     fragment MyAnswer on Answer {

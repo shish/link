@@ -18,8 +18,8 @@ jobs:
         runs-on: ubuntu-24.04
         steps:
             - uses: actions/checkout@v7
-            - run: npm install
-            - run: npx biome ci
+            - run: npm ci
+            - run: npm run check
 
     publish:
         if: github.ref == 'refs/heads/main'

@@ -1,4 +1,3 @@
-import { Www } from "../gql/graphql";
 import { CompareSection } from "./CompareSection";
 
 describe("test", () => {
@@ -12,46 +11,49 @@ describe("test", () => {
                             section: "Food",
                             order: 42,
                             text: "Cake",
-                            mine: Www.Want,
-                            theirs: Www.Will,
+                            flip: null,
+                            mine: "WANT",
+                            theirs: "WILL",
                         },
                         {
                             section: "Food",
                             order: 43,
                             text: "Pie",
-                            mine: Www.Will,
-                            theirs: Www.Want,
+                            flip: null,
+                            mine: "WILL",
+                            theirs: "WANT",
                         },
                         {
                             section: "Food",
                             order: 44,
                             text: "Pastry",
-                            mine: Www.Want,
-                            theirs: Www.Want,
+                            flip: null,
+                            mine: "WANT",
+                            theirs: "WANT",
                         },
                         {
                             section: "Food",
                             order: 45,
                             text: "Cooking Eggs",
                             flip: "Eating Eggs",
-                            mine: Www.Want,
-                            theirs: Www.Will,
+                            mine: "WANT",
+                            theirs: "WILL",
                         },
                         {
                             section: "Food",
                             order: 46,
                             text: "Cooking Bacon",
                             flip: "Eating Bacon",
-                            mine: Www.Will,
-                            theirs: Www.Want,
+                            mine: "WILL",
+                            theirs: "WANT",
                         },
                         {
                             section: "Food",
                             order: 47,
                             text: "Cooking Cheese",
                             flip: "Eating Cheese",
-                            mine: Www.Want,
-                            theirs: Www.Want,
+                            mine: "WANT",
+                            theirs: "WANT",
                         },
                     ]}
                 />

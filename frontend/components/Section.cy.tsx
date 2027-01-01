@@ -1,6 +1,6 @@
 import { Section } from "./Section";
 
-const Fail = (): JSX.Element => {
+const Fail = (): React.JSX.Element => {
     throw new Error("fail");
 };
 

@@ -1,4 +1,3 @@
-import { Www } from "../gql/graphql";
 import { CompareIntro } from "./CompareIntro";
 
 describe("test", () => {
@@ -9,14 +8,16 @@ describe("test", () => {
             name: "TestName",
             longDescription: "TestLongDesc",
         },
+        owner: null,
         comparison: [
             {
                 id: 1,
                 section: "TestSection",
                 order: 1,
                 text: "TestText",
-                mine: Www.Will,
-                theirs: Www.Will,
+                flip: null,
+                mine: "WILL" as const,
+                theirs: "WILL" as const,
             },
         ],
     };

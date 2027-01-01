@@ -2,7 +2,7 @@
 FROM node:26 AS build
 COPY package.json package-lock.json /app/
 WORKDIR /app
-RUN npm install
+RUN npm ci
 COPY . /app
 RUN npm run build
 

@@ -10,7 +10,6 @@ describe("test", () => {
             longDescription: "Test Long Description",
             owner: { username: "Shish" },
             questions: [],
-            myResponse: {},
         };
         cy.mount(<SurveyDescription survey={s} />);
         cy.contains("Created by Shish").should("exist");
