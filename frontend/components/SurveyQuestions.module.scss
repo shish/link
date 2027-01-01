@@ -56,12 +56,12 @@
     justify-content: space-between;
     align-items: center;
 
-    button:first-child {
-        flex: 0 0 25%;
-    }
-
     button {
         flex: 1 1 50%;
+    }
+
+    button:first-child {
+        flex: 0 0 25%;
     }
 
     button:last-child {

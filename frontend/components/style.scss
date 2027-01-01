@@ -83,6 +83,18 @@ SECTION {
     }
 }
 
+INPUT[type="text"],
+INPUT[type="password"],
+INPUT[type="email"],
+INPUT[type="submit"],
+INPUT[type="button"],
+BUTTON {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    margin: 0.1rem 0;
+}
+
 TABLE.zebra {
     width: 100%;
     border-spacing: 0px;
@@ -131,18 +143,6 @@ TABLE.zebra {
 LABEL {
     font-weight: normal;
     margin-bottom: 0px;
-}
-
-INPUT[type="text"],
-INPUT[type="password"],
-INPUT[type="email"],
-INPUT[type="submit"],
-INPUT[type="button"],
-BUTTON {
-    width: 100%;
-    padding: 0.5rem;
-    border-radius: 0.5rem;
-    margin: 0.1rem 0;
 }
 
 FORM {
