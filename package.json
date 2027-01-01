@@ -19,26 +19,26 @@
         "all": "concurrently npm:backend npm:start npm:test npm:codegen"
     },
     "dependencies": {
-        "@apollo/client": "^4.3.8",
+        "@apollo/client": "^4.3.12",
         "@fortawesome/free-solid-svg-icons": "^7.3.0",
         "@shish2k/react-faicon": "^0.1.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "react-router-dom": "^7.18.7",
-        "react-tooltip": "^6.0.13",
+        "react-router-dom": "^7.18.8",
+        "react-tooltip": "^6.0.15",
         "usehooks-ts": "^3.1.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.9",
+        "@biomejs/biome": "^2.6.12",
         "@graphql-codegen/cli": "^8.0.0",
         "@graphql-codegen/client-preset": "^7.0.1",
-        "@types/react": "^19.3.3",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.3.0",
-        "concurrently": "^10.0.7",
-        "cypress": "^16.4.0",
+        "@vitejs/plugin-react": "^6.4.0",
+        "concurrently": "^10.1.0",
+        "cypress": "^16.7.0",
         "sass": "^1.108.2",
-        "typescript": "^7.0",
+        "typescript": "^7.1",
         "vite": "^8.4",
         "vitest": "^5.1.2"
     }
