@@ -15,6 +15,6 @@
         "noEmit": true,
         "jsx": "react-jsx"
     },
-    "include": ["frontend", "cypress/support/component.ts"],
+    "include": ["frontend", ".storybook"],
     "references": [{ "path": "./tsconfig.node.json" }]
 }

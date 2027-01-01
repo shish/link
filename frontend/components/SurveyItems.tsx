@@ -55,7 +55,7 @@ export const SurveyItems = sectionMaker(() => {
         q.refetch().catch((e) => {
             console.error("Error refetching surveys:", e);
         });
-    }, [me, q]);
+    }, [me, q.refetch]);
 
     ///////////////////////////////////////////////////////////////////
     // Hook edge case handling
